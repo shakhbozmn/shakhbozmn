@@ -1,3 +1,78 @@
+<style>
+.connections-list details {
+  opacity: 0;
+  transform: translateY(4px);
+  animation: reveal-channel 0.5s ease-out 7s forwards;
+}
+.connections-list details:nth-of-type(2) { animation-delay: 7.4s; }
+.connections-list details:nth-of-type(3) { animation-delay: 7.8s; }
+.connections-list details:nth-of-type(4) { animation-delay: 8.2s; }
+.conn-header {
+  display: inline-grid;
+  grid-template-columns: 22px 90px 110px 90px 110px 16px;
+  gap: 14px;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  color: #6e7681;
+  text-transform: uppercase;
+  padding: 4px 0 8px 0;
+  border-bottom: 1px solid #d1d9e0;
+  margin-bottom: 4px;
+  opacity: 0;
+  animation: reveal-channel 0.5s ease-out 6.5s forwards;
+}
+@keyframes reveal-channel {
+  to { opacity: 1; transform: translateY(0); }
+}
+.connections-list details > summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 6px 0;
+}
+.connections-list details > summary::-webkit-details-marker { display: none; }
+.conn-row {
+  display: inline-grid;
+  grid-template-columns: 22px 90px 110px 90px 110px 16px;
+  gap: 14px;
+  align-items: center;
+  font-size: 14px;
+}
+.conn-row img.badge { height: 18px; vertical-align: middle; }
+.conn-row .chevron {
+  color: #6e7681;
+  font-size: 11px;
+  transition: transform 0.2s ease, color 0.2s ease;
+  justify-self: end;
+}
+.conn-row:hover .chevron { color: #0969da; }
+.connections-list details[open] > summary .conn-row .chevron {
+  transform: rotate(90deg);
+  color: #0969da;
+}
+.conn-hint {
+  display: block;
+  font-size: 11px;
+  color: #6e7681;
+  margin: 0 0 6px 36px;
+  opacity: 0;
+  animation: reveal-channel 0.5s ease-out 6.7s forwards;
+}
+.conn-hint .pulse {
+  display: inline-block;
+  animation: pulse-chevron 1.6s ease-in-out infinite;
+}
+@keyframes pulse-chevron {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(3px); }
+}
+.conn-row code { font-size: 13px; }
+.conn-row .service { font-weight: 600; }
+.conn-row .port { color: #6e7681; }
+.connections-list details[open] > summary .service { color: #0969da; }
+</style>
+
 <div align="center">
 
 <a href="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/terminal" aria-label="Open interactive terminal">
@@ -75,81 +150,6 @@
 </div>
 
 <small class="conn-hint">click any row to expand <span class="pulse">▸</span></small>
-
-<style>
-.connections-list details {
-  opacity: 0;
-  transform: translateY(4px);
-  animation: reveal-channel 0.5s ease-out 7s forwards;
-}
-.connections-list details:nth-of-type(2) { animation-delay: 7.4s; }
-.connections-list details:nth-of-type(3) { animation-delay: 7.8s; }
-.connections-list details:nth-of-type(4) { animation-delay: 8.2s; }
-.conn-header {
-  display: inline-grid;
-  grid-template-columns: 22px 90px 110px 90px 110px 16px;
-  gap: 14px;
-  align-items: center;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.8px;
-  color: #6e7681;
-  text-transform: uppercase;
-  padding: 4px 0 8px 0;
-  border-bottom: 1px solid #d1d9e0;
-  margin-bottom: 4px;
-  opacity: 0;
-  animation: reveal-channel 0.5s ease-out 6.5s forwards;
-}
-@keyframes reveal-channel {
-  to { opacity: 1; transform: translateY(0); }
-}
-.connections-list details > summary {
-  list-style: none;
-  cursor: pointer;
-  padding: 6px 0;
-}
-.connections-list details > summary::-webkit-details-marker { display: none; }
-.conn-row {
-  display: inline-grid;
-  grid-template-columns: 22px 90px 110px 90px 110px 16px;
-  gap: 14px;
-  align-items: center;
-  font-size: 14px;
-}
-.conn-row img.badge { height: 18px; vertical-align: middle; }
-.conn-row .chevron {
-  color: #6e7681;
-  font-size: 11px;
-  transition: transform 0.2s ease, color 0.2s ease;
-  justify-self: end;
-}
-.conn-row:hover .chevron { color: #0969da; }
-.connections-list details[open] > summary .conn-row .chevron {
-  transform: rotate(90deg);
-  color: #0969da;
-}
-.conn-hint {
-  display: block;
-  font-size: 11px;
-  color: #6e7681;
-  margin: 0 0 6px 36px;
-  opacity: 0;
-  animation: reveal-channel 0.5s ease-out 6.7s forwards;
-}
-.conn-hint .pulse {
-  display: inline-block;
-  animation: pulse-chevron 1.6s ease-in-out infinite;
-}
-@keyframes pulse-chevron {
-  0%, 100% { transform: translateX(0); }
-  50% { transform: translateX(3px); }
-}
-.conn-row code { font-size: 13px; }
-.conn-row .service { font-weight: 600; }
-.conn-row .port { color: #6e7681; }
-.connections-list details[open] > summary .service { color: #0969da; }
-</style>
 
 <div class="connections-list">
 
