@@ -80,89 +80,65 @@
 <tbody>
 <tr><td colspan="5" style="padding:0;">
 <details style="border:0;background:transparent;padding:0;">
-<summary style="cursor:pointer;list-style:none;padding:0;">
-<table style="width:100%;border-collapse:collapse;border:none;" cellpadding="0" cellspacing="0">
-<tr >
-<td style="padding:8px;width:24px;vertical-align:middle;"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="18" height="18" alt="telegram" /></td>
-<td style="padding:8px;width:90px;vertical-align:middle;"><code>9000/tcp</code></td>
-<td style="padding:8px;width:110px;vertical-align:middle;"><b>telegram</b></td>
-<td style="padding:8px;width:90px;vertical-align:middle;"><img src="https://img.shields.io/badge/OPEN-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="OPEN" /></td>
-<td style="padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/%E2%89%A42h-26A5E4?style=flat-square&logo=clockify&logoColor=white" alt="≤2h" /></td>
-</tr>
-</table>
+<summary style="cursor:pointer;list-style:none;padding:0;display:block;">
+<div style="display:inline-block;width:24px;padding:8px 8px 8px 0;vertical-align:middle;"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="18" height="18" alt="telegram" /></div>
+<div style="display:inline-block;width:90px;padding:8px;vertical-align:middle;"><code>9000/tcp</code></div>
+<div style="display:inline-block;width:110px;padding:8px;vertical-align:middle;"><b>telegram</b></div>
+<div style="display:inline-block;width:90px;padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/OPEN-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="OPEN" /></div>
+<div style="display:inline-block;padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/%E2%89%A42h-26A5E4?style=flat-square&logo=clockify&logoColor=white" alt="≤2h" /></div>
 </summary>
-<table style="width:100%;border-collapse:collapse;border:none;" cellpadding="0" cellspacing="0">
-<tr><td style="padding:8px 8px 16px 32px;">
+<div style="padding:8px 8px 16px 32px;">
 fastest lane — quick questions, async back-and-forth, just saying hi.<br>
 <a href="https://t.me/shakhbozms">→ open chat</a> · <code>t.me/shakhbozms</code>
-</td></tr>
-</table>
+</div>
 </details>
 </td></tr>
 
 <tr><td colspan="5" style="padding:0;">
 <details style="border:0;background:transparent;padding:0;">
-<summary style="cursor:pointer;list-style:none;padding:0;">
-<table style="width:100%;border-collapse:collapse;border:none;" cellpadding="0" cellspacing="0">
-<tr >
-<td style="padding:8px;width:24px;vertical-align:middle;"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="18" height="18" alt="email" /></td>
-<td style="padding:8px;width:90px;vertical-align:middle;"><code>0025/tcp</code></td>
-<td style="padding:8px;width:110px;vertical-align:middle;"><b>email</b></td>
-<td style="padding:8px;width:90px;vertical-align:middle;"><img src="https://img.shields.io/badge/OPEN-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="OPEN" /></td>
-<td style="padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/%E2%89%A424h-EA4335?style=flat-square&logo=clockify&logoColor=white" alt="≤24h" /></td>
-</tr>
-</table>
+<summary style="cursor:pointer;list-style:none;padding:0;display:block;">
+<div style="display:inline-block;width:24px;padding:8px 8px 8px 0;vertical-align:middle;"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="18" height="18" alt="email" /></div>
+<div style="display:inline-block;width:90px;padding:8px;vertical-align:middle;"><code>0025/tcp</code></div>
+<div style="display:inline-block;width:110px;padding:8px;vertical-align:middle;"><b>email</b></div>
+<div style="display:inline-block;width:90px;padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/OPEN-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="OPEN" /></div>
+<div style="display:inline-block;padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/%E2%89%A424h-EA4335?style=flat-square&logo=clockify&logoColor=white" alt="≤24h" /></div>
 </summary>
-<table style="width:100%;border-collapse:collapse;border:none;" cellpadding="0" cellspacing="0">
-<tr><td style="padding:8px 8px 16px 32px;">
+<div style="padding:8px 8px 16px 32px;">
 best for detail — proposals, longer technical asks, formal intros.<br>
 <a href="mailto:shakhbozmn@gmail.com">→ send email</a> · <code>shakhbozmn@gmail.com</code>
-</td></tr>
-</table>
+</div>
 </details>
 </td></tr>
 
 <tr><td colspan="5" style="padding:0;">
 <details style="border:0;background:transparent;padding:0;">
-<summary style="cursor:pointer;list-style:none;padding:0;">
-<table style="width:100%;border-collapse:collapse;border:none;" cellpadding="0" cellspacing="0">
-<tr >
-<td style="padding:8px;width:24px;vertical-align:middle;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="18" height="18" alt="linkedin" /></td>
-<td style="padding:8px;width:90px;vertical-align:middle;"><code>0443/tcp</code></td>
-<td style="padding:8px;width:110px;vertical-align:middle;"><b>linkedin</b></td>
-<td style="padding:8px;width:90px;vertical-align:middle;"><img src="https://img.shields.io/badge/OPEN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="OPEN" /></td>
-<td style="padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/by%20appt-0A66C2?style=flat-square&logo=clockify&logoColor=white" alt="by appt" /></td>
-</tr>
-</table>
+<summary style="cursor:pointer;list-style:none;padding:0;display:block;">
+<div style="display:inline-block;width:24px;padding:8px 8px 8px 0;vertical-align:middle;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="18" height="18" alt="linkedin" /></div>
+<div style="display:inline-block;width:90px;padding:8px;vertical-align:middle;"><code>0443/tcp</code></div>
+<div style="display:inline-block;width:110px;padding:8px;vertical-align:middle;"><b>linkedin</b></div>
+<div style="display:inline-block;width:90px;padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/OPEN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="OPEN" /></div>
+<div style="display:inline-block;padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/by%20appt-0A66C2?style=flat-square&logo=clockify&logoColor=white" alt="by appt" /></div>
 </summary>
-<table style="width:100%;border-collapse:collapse;border:none;" cellpadding="0" cellspacing="0">
-<tr><td style="padding:8px 8px 16px 32px;">
+<div style="padding:8px 8px 16px 32px;">
 work-facing — roles, collabs, recommendations. Slower here on purpose.<br>
 <a href="https://linkedin.com/in/shakhbozms">→ connect</a> · <code>/in/shakhbozms</code>
-</td></tr>
-</table>
+</div>
 </details>
 </td></tr>
 
 <tr><td colspan="5" style="padding:0;">
 <details style="border:0;background:transparent;padding:0;">
-<summary style="cursor:pointer;list-style:none;padding:0;">
-<table style="width:100%;border-collapse:collapse;border:none;" cellpadding="0" cellspacing="0">
-<tr>
-<td style="padding:8px;width:24px;vertical-align:middle;"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="18" height="18" alt="website" /></td>
-<td style="padding:8px;width:90px;vertical-align:middle;"><code>0080/tcp</code></td>
-<td style="padding:8px;width:110px;vertical-align:middle;"><b>website</b></td>
-<td style="padding:8px;width:90px;vertical-align:middle;"><img src="https://img.shields.io/badge/OPEN-34A853?style=flat-square&logo=googlechrome&logoColor=white" alt="OPEN" /></td>
-<td style="padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/long--form-34A853?style=flat-square&logo=clockify&logoColor=white" alt="long-form" /></td>
-</tr>
-</table>
+<summary style="cursor:pointer;list-style:none;padding:0;display:block;">
+<div style="display:inline-block;width:24px;padding:8px 8px 8px 0;vertical-align:middle;"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="18" height="18" alt="website" /></div>
+<div style="display:inline-block;width:90px;padding:8px;vertical-align:middle;"><code>0080/tcp</code></div>
+<div style="display:inline-block;width:110px;padding:8px;vertical-align:middle;"><b>website</b></div>
+<div style="display:inline-block;width:90px;padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/OPEN-34A853?style=flat-square&logo=googlechrome&logoColor=white" alt="OPEN" /></div>
+<div style="display:inline-block;padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/long--form-34A853?style=flat-square&logo=clockify&logoColor=white" alt="long-form" /></div>
 </summary>
-<table style="width:100%;border-collapse:collapse;border:none;" cellpadding="0" cellspacing="0">
-<tr><td style="padding:8px 8px 16px 32px;">
+<div style="padding:8px 8px 16px 32px;">
 writeups, project deep-dives — the stuff too long for a chat message.<br>
 <a href="https://shahbozms.uz">→ visit</a> · <code>shahbozms.uz</code>
-</td></tr>
-</table>
+</div>
 </details>
 </td></tr>
 </tbody>
