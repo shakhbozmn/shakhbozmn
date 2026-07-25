@@ -2,9 +2,9 @@
 
 <a href="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/terminal" aria-label="Open interactive terminal">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/preview.gif?theme=dark&v=23">
-    <source media="(prefers-color-scheme: light)" srcset="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/preview.gif?theme=light&v=23">
-    <img alt="Live terminal autoplay preview" src="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/preview.gif?theme=dark&v=23" style="display:block;width:100%;max-width:760px;border-radius:12px;" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/preview.gif?theme=dark&v=24">
+    <source media="(prefers-color-scheme: light)" srcset="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/preview.gif?theme=light&v=24">
+    <img alt="Live terminal autoplay preview" src="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/preview.gif?theme=dark&v=24" style="display:block;width:100%;max-width:760px;border-radius:12px;" />
   </picture>
 </a>
 
@@ -79,10 +79,10 @@
 </thead>
 <tbody>
 <tr><td colspan="5" style="padding:0;">
-<details>
-<summary style="cursor:pointer;list-style:none;">
+<details style="border:0;background:transparent;padding:0;">
+<summary style="cursor:pointer;list-style:none;padding:0;">
 <table style="width:100%;border-collapse:collapse;border:none;" cellpadding="0" cellspacing="0">
-<tr>
+<tr >
 <td style="padding:8px;width:24px;vertical-align:middle;"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="18" height="18" alt="telegram" /></td>
 <td style="padding:8px;width:90px;vertical-align:middle;"><code>9000/tcp</code></td>
 <td style="padding:8px;width:110px;vertical-align:middle;"><b>telegram</b></td>
@@ -101,10 +101,10 @@ fastest lane — quick questions, async back-and-forth, just saying hi.<br>
 </td></tr>
 
 <tr><td colspan="5" style="padding:0;">
-<details>
-<summary style="cursor:pointer;list-style:none;">
+<details style="border:0;background:transparent;padding:0;">
+<summary style="cursor:pointer;list-style:none;padding:0;">
 <table style="width:100%;border-collapse:collapse;border:none;" cellpadding="0" cellspacing="0">
-<tr>
+<tr >
 <td style="padding:8px;width:24px;vertical-align:middle;"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="18" height="18" alt="email" /></td>
 <td style="padding:8px;width:90px;vertical-align:middle;"><code>0025/tcp</code></td>
 <td style="padding:8px;width:110px;vertical-align:middle;"><b>email</b></td>
@@ -123,10 +123,10 @@ best for detail — proposals, longer technical asks, formal intros.<br>
 </td></tr>
 
 <tr><td colspan="5" style="padding:0;">
-<details>
-<summary style="cursor:pointer;list-style:none;">
+<details style="border:0;background:transparent;padding:0;">
+<summary style="cursor:pointer;list-style:none;padding:0;">
 <table style="width:100%;border-collapse:collapse;border:none;" cellpadding="0" cellspacing="0">
-<tr>
+<tr >
 <td style="padding:8px;width:24px;vertical-align:middle;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="18" height="18" alt="linkedin" /></td>
 <td style="padding:8px;width:90px;vertical-align:middle;"><code>0443/tcp</code></td>
 <td style="padding:8px;width:110px;vertical-align:middle;"><b>linkedin</b></td>
@@ -145,8 +145,8 @@ work-facing — roles, collabs, recommendations. Slower here on purpose.<br>
 </td></tr>
 
 <tr><td colspan="5" style="padding:0;">
-<details>
-<summary style="cursor:pointer;list-style:none;">
+<details style="border:0;background:transparent;padding:0;">
+<summary style="cursor:pointer;list-style:none;padding:0;">
 <table style="width:100%;border-collapse:collapse;border:none;" cellpadding="0" cellspacing="0">
 <tr>
 <td style="padding:8px;width:24px;vertical-align:middle;"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="18" height="18" alt="website" /></td>
