@@ -81,9 +81,9 @@
 
 <tr style="border-bottom:1px solid #eaeef2;">
 <td style="padding:8px;" colspan="5">
-<details>
+<details style="border:none;background:transparent;">
 <summary style="cursor:pointer;list-style:none;">
-<table style="width:100%;border-collapse:collapse;">
+<table style="width:100%;border-collapse:collapse;border:none;" cellpadding="0" cellspacing="0">
 <tr>
 <td style="width:24px;vertical-align:middle;"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="18" height="18" alt="telegram" /></td>
 <td style="width:90px;vertical-align:middle;"><code>9000/tcp</code></td>
@@ -102,9 +102,9 @@ fastest lane — quick questions, async back-and-forth, just saying hi.<br>
 
 <tr style="border-bottom:1px solid #eaeef2;">
 <td style="padding:8px;" colspan="5">
-<details>
+<details style="border:none;background:transparent;">
 <summary style="cursor:pointer;list-style:none;">
-<table style="width:100%;border-collapse:collapse;">
+<table style="width:100%;border-collapse:collapse;border:none;" cellpadding="0" cellspacing="0">
 <tr>
 <td style="width:24px;vertical-align:middle;"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="18" height="18" alt="email" /></td>
 <td style="width:90px;vertical-align:middle;"><code>0025/tcp</code></td>
@@ -123,9 +123,9 @@ best for detail — proposals, longer technical asks, formal intros.<br>
 
 <tr style="border-bottom:1px solid #eaeef2;">
 <td style="padding:8px;" colspan="5">
-<details>
+<details style="border:none;background:transparent;">
 <summary style="cursor:pointer;list-style:none;">
-<table style="width:100%;border-collapse:collapse;">
+<table style="width:100%;border-collapse:collapse;border:none;" cellpadding="0" cellspacing="0">
 <tr>
 <td style="width:24px;vertical-align:middle;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="18" height="18" alt="linkedin" /></td>
 <td style="width:90px;vertical-align:middle;"><code>0443/tcp</code></td>
@@ -144,9 +144,9 @@ work-facing — roles, collabs, recommendations. Slower here on purpose.<br>
 
 <tr>
 <td style="padding:8px;" colspan="5">
-<details>
+<details style="border:none;background:transparent;">
 <summary style="cursor:pointer;list-style:none;">
-<table style="width:100%;border-collapse:collapse;">
+<table style="width:100%;border-collapse:collapse;border:none;" cellpadding="0" cellspacing="0">
 <tr>
 <td style="width:24px;vertical-align:middle;"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="18" height="18" alt="website" /></td>
 <td style="width:90px;vertical-align:middle;"><code>0080/tcp</code></td>
