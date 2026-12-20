@@ -39,7 +39,7 @@ I build web and mobile products end to end. Technical co-founder of [Gnezdo Trav
 ## Latest
 
 <!-- FLIGHT_RECORDER:START -->
-**Latest public transmission:** [feathers-board](https://github.com/shakhbozmn/feathers-board) · JavaScript · updated 2026-07-19
+**Latest public transmission:** [gnezdo-public](https://github.com/shakhbozmn/gnezdo-public) · TypeScript · updated 2026-08-09
 <!-- FLIGHT_RECORDER:END -->
 
 ## Connections
