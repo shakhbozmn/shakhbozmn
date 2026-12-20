@@ -77,25 +77,28 @@ export function statusForHour(hour) {
   return STATUS_WINDOWS[STATUS_WINDOWS.length - 1]
 }
 
+// Asia/Tashkent is a fixed UTC+5 with no daylight saving time, so the local
+// time is plain arithmetic. This avoids building an Intl.DateTimeFormat with a
+// time zone, which costs more CPU than the rest of the GIF render.
+const TASHKENT_OFFSET_MS = 5 * 60 * 60 * 1000
+const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
+const pad2 = (n) => String(n).padStart(2, '0')
+
+function tashkentParts(date) {
+  const local = new Date(date.getTime() + TASHKENT_OFFSET_MS)
+  return {
+    weekday: WEEKDAYS[local.getUTCDay()],
+    year: String(local.getUTCFullYear()),
+    month: pad2(local.getUTCMonth() + 1),
+    day: pad2(local.getUTCDate()),
+    hour: pad2(local.getUTCHours()),
+    minute: pad2(local.getUTCMinutes())
+  }
+}
+
 export function statusLinesFor(date) {
-  const fmt = new Intl.DateTimeFormat('en-GB', {
-    timeZone: TIME_ZONE,
-    weekday: 'short',
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-    hour: '2-digit',
-    minute: '2-digit',
-    hour12: false
-  })
-  const parts = Object.fromEntries(
-    fmt
-      .formatToParts(date)
-      .filter((p) => p.type !== 'literal')
-      .map((p) => [p.type, p.value])
-  )
-  const hour = Number(parts.hour)
-  const w = statusForHour(hour)
+  const parts = tashkentParts(date)
+  const w = statusForHour(Number(parts.hour))
   return [
     `${parts.weekday} ${parts.year}-${parts.month}-${parts.day} ${parts.hour}:${parts.minute} · ${TIME_ZONE}`,
     `▌ ${w.header}`,
@@ -105,17 +108,5 @@ export function statusLinesFor(date) {
 }
 
 export function statusHourFor(date = new Date()) {
-  const fmt = new Intl.DateTimeFormat('en-GB', {
-    timeZone: TIME_ZONE,
-    hour: '2-digit',
-    hour12: false
-  })
-  return Number(
-    Object.fromEntries(
-      fmt
-        .formatToParts(date)
-        .filter((p) => p.type !== 'literal')
-        .map((p) => [p.type, p.value])
-    ).hour
-  )
+  return Number(tashkentParts(date).hour)
 }
