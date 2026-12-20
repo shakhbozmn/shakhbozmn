@@ -1,14 +1,10 @@
 <div align="center">
 
-### Full-stack engineer · React, Next.js, TypeScript, Node.js
-
-I build web and mobile products end to end. Technical co-founder of [Gnezdo Travel](https://github.com/shakhbozmn/gnezdo-public), a property management system and channel manager for short-term rentals that syncs with 50+ booking channels, including Airbnb and Booking.com. Based in Tashkent, Uzbekistan (UTC+5).
-
 <a href="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/terminal" aria-label="Open interactive terminal">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/preview.gif?theme=dark&v=25">
-    <source media="(prefers-color-scheme: light)" srcset="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/preview.gif?theme=light&v=25">
-    <img alt="Live terminal autoplay preview" src="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/preview.gif?theme=dark&v=25" style="display:block;width:100%;max-width:760px;border-radius:12px;" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/preview.gif?theme=dark&v=24">
+    <source media="(prefers-color-scheme: light)" srcset="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/preview.gif?theme=light&v=24">
+    <img alt="Live terminal autoplay preview" src="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/preview.gif?theme=dark&v=24" style="display:block;width:100%;max-width:760px;border-radius:12px;" />
   </picture>
 </a>
 
@@ -17,36 +13,60 @@ I build web and mobile products end to end. Technical co-founder of [Gnezdo Trav
 ## Stack
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,mongodb,postgres,redis,firebase,docker,githubactions,cloudflare&perline=7" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, MongoDB, PostgreSQL, Redis, Firebase, Docker, GitHub Actions, Cloudflare" /></a>
+  <a href="https://react.dev"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" width="42" /></a>
+  <a href="https://nextjs.org"><img src="https://cdn.simpleicons.org/nextdotjs/9CA3AF" alt="Next.js" width="42" /></a>
+  <a href="https://www.typescriptlang.org"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" width="42" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" width="42" /></a>
+  <a href="https://reactnative.dev"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React Native" width="42" /></a>
+  <a href="https://expo.dev"><img src="https://cdn.simpleicons.org/expo/9CA3AF" alt="Expo" width="42" /></a>
+  <a href="https://tailwindcss.com"><img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="Tailwind CSS" width="42" /></a>
+  <a href="https://tanstack.com/query"><img src="https://cdn.simpleicons.org/reactquery/FF4154" alt="TanStack Query" width="42" /></a>
+  <a href="https://nodejs.org"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="Node.js" width="42" /></a>
+  <a href="https://feathersjs.com"><img src="https://feathersjs.com/logo.svg" alt="FeathersJS" width="42" /></a>
+  <a href="https://www.mongodb.com"><img src="https://cdn.simpleicons.org/mongodb/47A248" alt="MongoDB" width="42" /></a>
+  <a href="https://www.postgresql.org"><img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" width="42" /></a>
+  <a href="https://redis.io"><img src="https://cdn.simpleicons.org/redis/FF4438" alt="Redis" width="42" /></a>
+  <a href="https://firebase.google.com"><img src="https://cdn.simpleicons.org/firebase/DD2C00" alt="Firebase" width="42" /></a>
+  <a href="https://vitest.dev"><img src="https://cdn.simpleicons.org/vitest/6E9F18" alt="Vitest" width="42" /></a>
+  <a href="https://www.docker.com"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" width="42" /></a>
+  <a href="https://traefik.io"><img src="https://cdn.simpleicons.org/traefikproxy/24A1C1" alt="Traefik" width="42" /></a>
+  <a href="https://grafana.com"><img src="https://cdn.simpleicons.org/grafana/F46800" alt="Grafana" width="42" /></a>
+  <a href="https://github.com/features/actions"><img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions" width="42" /></a>
+  <a href="https://workers.cloudflare.com"><img src="https://cdn.simpleicons.org/cloudflareworkers/F38020" alt="Cloudflare Workers" width="42" /></a>
+  <a href="https://www.anthropic.com/claude"><img src="https://cdn.simpleicons.org/anthropic/D97757" alt="Claude Code" width="42" /></a>
 </p>
 
-**Frontend:** React, Next.js (App Router, SSR), React Native (Expo), Tailwind CSS, shadcn/ui, Ant Design, TanStack Query, Zustand<br>
-**Backend:** Node.js, FeathersJS v5, REST, Socket.IO, BullMQ<br>
-**Data:** MongoDB, PostgreSQL, Redis, Firebase<br>
-**Testing & DevOps:** Vitest, Testing Library, E2E testing, Docker, GitHub Actions, Cloudflare Workers<br>
-**AI:** LLM API integration, RAG, AI coding agents (Claude Code)<br>
-**Currently learning:** native iOS (Swift) and Android (Kotlin), Gemini SDK
+## Currently learning
 
-## Featured projects
+<p align="center">
+  <a href="https://ai.google.dev/gemini-api/sdk"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="Gemini SDK" width="42" /></a>
+  <a href="https://swift.org"><img src="https://cdn.simpleicons.org/swift/F05138" alt="Swift (native)" width="42" /></a>
+  <a href="https://kotlinlang.org"><img src="https://cdn.simpleicons.org/kotlin/7F52FF" alt="Kotlin (native)" width="42" /></a>
+</p>
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[Gnezdo Travel](https://github.com/shakhbozmn/gnezdo-public)** | Property management system and channel manager for short-term rentals: bookings, calendar, OTA channel sync, reviews and reporting. Multi-tenant, RU/EN/UZ. | Next.js 16, React 19, TypeScript, TanStack Query, Tailwind, Vitest |
-| **[feathers-playground](https://github.com/shakhbozmn/feathers-board)** | Interactive API playground for FeathersJS v5, published on [npm](https://www.npmjs.com/package/feathers-playground). Service discovery, request testing, schema views. | Next.js, TypeScript, FeathersJS |
-| **[4work](https://github.com/shakhbozmn/4work)** | Two-sided freelance marketplace with client and freelancer roles, applications and project assignment. 80%+ test coverage. | Python, Django |
-| **[flight-delay-prediction](https://github.com/shakhbozmn/flight-delay-prediction)** | Flight-delay risk classifier with leakage-safe temporal evaluation and a Streamlit dashboard. | Python, scikit-learn, Streamlit |
+## Shipped
+
+- **[Gnezdo Travel](https://github.com/shakhbozmn/gnezdo-public)** — PMS + channel manager for short-term rentals, synced with 50+ booking channels.
+  <img src="https://cdn.simpleicons.org/nextdotjs/9CA3AF" alt="Next.js" height="20" /> <img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" height="20" /> <img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" height="20" /> · [repo](https://github.com/shakhbozmn/gnezdo-public)
+- **[feathers-board](https://github.com/shakhbozmn/feathers-board)** — FeathersJS v5 playground.
+  <img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" height="20" /> <img src="https://feathersjs.com/logo.svg" alt="FeathersJS" height="20" /> · [repo](https://github.com/shakhbozmn/feathers-board) · [npm](https://www.npmjs.com/package/feathers-playground)
+- **[4work](https://github.com/shakhbozmn/4work)** — Two-sided freelance marketplace.
+  <img src="https://cdn.simpleicons.org/django/44B78B" alt="Django" height="20" /> <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" height="20" /> · [repo](https://github.com/shakhbozmn/4work)
+- **[Scrap Fortress](https://github.com/shakhbozmn/scrap-fortress)** — Unity tower defense.
+  <img src="https://cdn.simpleicons.org/unity/FFFFFF" alt="Unity" height="20" /> <img src="https://cdn.simpleicons.org/dotnet/512BD4" alt="C#" height="20" /> · [repo](https://github.com/shakhbozmn/scrap-fortress)
+- **[flight-delay-prediction](https://github.com/shakhbozmn/flight-delay-prediction)** — U.S. flight delay risk classifier.
+  <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" height="20" /> <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt="scikit-learn" height="20" /> <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit" height="20" /> · [repo](https://github.com/shakhbozmn/flight-delay-prediction)
 
 ## Latest
 
 <!-- FLIGHT_RECORDER:START -->
 **Latest public transmission:** [gnezdo-public](https://github.com/shakhbozmn/gnezdo-public) · TypeScript · updated 2026-08-09
 <!-- FLIGHT_RECORDER:END -->
-
 ## Connections
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=1500&pause=800&color=FFFFFF&center=true&vCenter=true&multiline=true&repeat=false&width=460&height=70&lines=%24+ping+shahbozms+--channels+-v;scanning+open+ports...;4+channels+found" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=1500&pause=800&color=FFFFFF&center=true&vCenter=true&multiline=true&repeat=false&width=460&height=70&lines=%24+ping+shakhbozms+--channels+-v;scanning+open+ports...;4+channels+found" alt="typing" />
 
 <table style="width:100%;max-width:640px;border-collapse:collapse;font-size:14px;margin:0 auto;">
 <thead>
@@ -94,12 +114,12 @@ best for detail — proposals, longer technical asks, formal intros. <code>shakh
 <td style="padding:8px;vertical-align:middle;"><code>0443/tcp</code></td>
 <td style="padding:8px;vertical-align:middle;"><b>linkedin</b></td>
 <td style="padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/OPEN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="OPEN" /></td>
-<td style="padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/%E2%89%A448h-0A66C2?style=flat-square&logo=clockify&logoColor=white" alt="≤48h" /></td>
-<td style="padding:8px;vertical-align:middle;text-align:right;"><a href="https://www.linkedin.com/in/shahbozms">open →</a></td>
+<td style="padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/by%20appt-0A66C2?style=flat-square&logo=clockify&logoColor=white" alt="by appt" /></td>
+<td style="padding:8px;vertical-align:middle;text-align:right;"><a href="https://linkedin.com/in/shahbozms">open →</a></td>
 </tr>
 <tr style="border-bottom:1px solid #eaeef2;">
 <td colspan="6" style="padding:4px 8px 12px 32px;color:#6e7681;font-size:13px;">
-work-facing — roles, collaborations, recommendations. <code>/in/shahbozms</code>
+work-facing — roles, collabs, recommendations. Slower here on purpose. <code>/in/shahbozms</code>
 </td>
 </tr>
 
