@@ -1,5 +1,9 @@
 <div align="center">
 
+### Full-stack engineer · React, Next.js, TypeScript, Node.js
+
+I build web and mobile products end to end. Technical co-founder of [Gnezdo Travel](https://github.com/shakhbozmn/gnezdo-public), a property management system and channel manager for short-term rentals that syncs with 50+ booking channels, including Airbnb and Booking.com. Based in Tashkent, Uzbekistan (UTC+5).
+
 <a href="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/terminal" aria-label="Open interactive terminal">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://shakhbozmn-profile-clock.shakhbozmn.workers.dev/preview.gif?theme=dark&v=24">
@@ -13,57 +17,36 @@
 ## Stack
 
 <p align="center">
-  <a href="https://react.dev"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" width="42" /></a>
-  <a href="https://expo.dev"><img src="https://cdn.simpleicons.org/expo/000020" alt="Expo" width="42" /></a>
-  <a href="https://reactnative.dev"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React Native" width="42" /></a>
-  <a href="https://nextjs.org"><img src="https://cdn.simpleicons.org/nextdotjs/000000" alt="Next.js" width="42" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" width="42" /></a>
-  <a href="https://nodejs.org"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="Node.js" width="42" /></a>
-  <a href="https://www.mongodb.com"><img src="https://cdn.simpleicons.org/mongodb/47A248" alt="MongoDB" width="42" /></a>
-  <a href="https://www.docker.com"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" width="42" /></a>
-  <a href="https://traefik.io"><img src="https://cdn.simpleicons.org/traefikproxy/24A1C1" alt="Traefik" width="42" /></a>
-  <a href="https://www.portainer.io"><img src="https://cdn.simpleicons.org/portainer/13BEF9" alt="Portainer" width="42" /></a>
-  <a href="https://grafana.com"><img src="https://cdn.simpleicons.org/grafana/F46800" alt="Grafana" width="42" /></a>
-  <a href="https://github.com/shakhbozmn"><img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="42" /></a>
-  <a href="https://code.visualstudio.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="42" /></a>
-  <a href="https://developer.apple.com/xcode"><img src="https://cdn.simpleicons.org/xcode/147EFB" alt="Xcode" width="42" /></a>
-  <a href="https://developer.android.com/studio"><img src="https://cdn.simpleicons.org/android/3DDC84" alt="Android" width="42" /></a>
-  <a href="https://www.figma.com"><img src="https://cdn.simpleicons.org/figma/F24E1E" alt="Figma" width="42" /></a>
-  <a href="https://feathersjs.com"><img src="https://feathersjs.com/logo.svg" alt="FeathersJS" width="42" /></a>
-  <a href="https://www.anthropic.com/claude"><img src="https://cdn.simpleicons.org/anthropic/D97757" alt="Claude Code" width="42" /></a>
-  <a href="https://www.typescriptlang.org"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" width="42" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,mongodb,postgres,redis,firebase,docker,githubactions,cloudflare&perline=7" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, MongoDB, PostgreSQL, Redis, Firebase, Docker, GitHub Actions, Cloudflare" /></a>
 </p>
 
-## Currently learning
+**Frontend:** React, Next.js (App Router, SSR), React Native (Expo), Tailwind CSS, shadcn/ui, Ant Design, TanStack Query, Zustand<br>
+**Backend:** Node.js, FeathersJS v5, REST, Socket.IO, BullMQ<br>
+**Data:** MongoDB, PostgreSQL, Redis, Firebase<br>
+**Testing & DevOps:** Vitest, Testing Library, E2E testing, Docker, GitHub Actions, Cloudflare Workers<br>
+**AI:** LLM API integration, RAG, AI coding agents (Claude Code)<br>
+**Currently learning:** native iOS (Swift) and Android (Kotlin), Gemini SDK
 
-<p align="center">
-  <a href="https://ai.google.dev/gemini-api/sdk"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="Gemini SDK" width="42" /></a>
-  <a href="https://swift.org"><img src="https://cdn.simpleicons.org/swift/F05138" alt="Swift (native)" width="42" /></a>
-  <a href="https://kotlinlang.org"><img src="https://cdn.simpleicons.org/kotlin/7F52FF" alt="Kotlin (native)" width="42" /></a>
-  <a href="https://www.anthropic.com/claude"><img src="https://cdn.simpleicons.org/anthropic/D97757" alt="Claude Code" width="42" /></a>
-</p>
+## Featured projects
 
-## Shipped
-
-- **[feathers-board](https://github.com/shakhbozmn/feathers-board)** — FeathersJS v5 playground.
-  <img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" height="20" /> <img src="https://feathersjs.com/logo.svg" alt="FeathersJS" height="20" /> · [repo](https://github.com/shakhbozmn/feathers-board) · [npm](https://www.npmjs.com/package/feathers-playground)
-- **[4work](https://github.com/shakhbozmn/4work)** — Two-sided portfolio marketplace.
-  <img src="https://cdn.simpleicons.org/nextdotjs/000000" alt="Next.js" height="20" /> <img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" height="20" /> · [repo](https://github.com/shakhbozmn/4work)
-- **[Scrap Fortress](https://github.com/shakhbozmn/scrap-fortress)** — Unity tower defense.
-  <img src="https://cdn.simpleicons.org/unity/FFFFFF" alt="Unity" height="20" /> <img src="https://cdn.simpleicons.org/dotnet/512BD4" alt="C#" height="20" /> · [repo](https://github.com/shakhbozmn/scrap-fortress)
-- **[flight-delay-prediction](https://github.com/shakhbozmn/flight-delay-prediction)** — U.S. flight delay risk classifier.
-  <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" height="20" /> <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt="scikit-learn" height="20" /> <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit" height="20" /> · [repo](https://github.com/shakhbozmn/flight-delay-prediction)
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[Gnezdo Travel](https://github.com/shakhbozmn/gnezdo-public)** | Property management system and channel manager for short-term rentals: bookings, calendar, OTA channel sync, reviews and reporting. Multi-tenant, RU/EN/UZ. | Next.js 16, React 19, TypeScript, TanStack Query, Tailwind, Vitest |
+| **[feathers-playground](https://github.com/shakhbozmn/feathers-board)** | Interactive API playground for FeathersJS v5, published on [npm](https://www.npmjs.com/package/feathers-playground). Service discovery, request testing, schema views. | Next.js, TypeScript, FeathersJS |
+| **[4work](https://github.com/shakhbozmn/4work)** | Two-sided freelance marketplace with client and freelancer roles, applications and project assignment. 80%+ test coverage. | Python, Django |
+| **[flight-delay-prediction](https://github.com/shakhbozmn/flight-delay-prediction)** | Flight-delay risk classifier with leakage-safe temporal evaluation and a Streamlit dashboard. | Python, scikit-learn, Streamlit |
 
 ## Latest
 
 <!-- FLIGHT_RECORDER:START -->
 **Latest public transmission:** [feathers-board](https://github.com/shakhbozmn/feathers-board) · JavaScript · updated 2026-07-19
 <!-- FLIGHT_RECORDER:END -->
+
 ## Connections
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=1500&pause=800&color=FFFFFF&center=true&vCenter=true&multiline=true&repeat=false&width=460&height=70&lines=%24+ping+shakhbozms+--channels+-v;scanning+open+ports...;4+channels+found" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=1500&pause=800&color=FFFFFF&center=true&vCenter=true&multiline=true&repeat=false&width=460&height=70&lines=%24+ping+shahbozms+--channels+-v;scanning+open+ports...;4+channels+found" alt="typing" />
 
 <table style="width:100%;max-width:640px;border-collapse:collapse;font-size:14px;margin:0 auto;">
 <thead>
@@ -84,11 +67,11 @@
 <td style="padding:8px;vertical-align:middle;"><b>telegram</b></td>
 <td style="padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/OPEN-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="OPEN" /></td>
 <td style="padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/%E2%89%A42h-26A5E4?style=flat-square&logo=clockify&logoColor=white" alt="≤2h" /></td>
-<td style="padding:8px;vertical-align:middle;text-align:right;"><a href="https://t.me/shakhbozms">open →</a></td>
+<td style="padding:8px;vertical-align:middle;text-align:right;"><a href="https://t.me/shahbozms">open →</a></td>
 </tr>
 <tr style="border-bottom:1px solid #eaeef2;">
 <td colspan="6" style="padding:4px 8px 12px 32px;color:#6e7681;font-size:13px;">
-fastest lane — quick questions, async back-and-forth, just saying hi. <code>t.me/shakhbozms</code>
+fastest lane — quick questions, async back-and-forth, just saying hi. <code>t.me/shahbozms</code>
 </td>
 </tr>
 
@@ -111,12 +94,12 @@ best for detail — proposals, longer technical asks, formal intros. <code>shakh
 <td style="padding:8px;vertical-align:middle;"><code>0443/tcp</code></td>
 <td style="padding:8px;vertical-align:middle;"><b>linkedin</b></td>
 <td style="padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/OPEN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="OPEN" /></td>
-<td style="padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/by%20appt-0A66C2?style=flat-square&logo=clockify&logoColor=white" alt="by appt" /></td>
-<td style="padding:8px;vertical-align:middle;text-align:right;"><a href="https://linkedin.com/in/shakhbozms">open →</a></td>
+<td style="padding:8px;vertical-align:middle;"><img src="https://img.shields.io/badge/%E2%89%A448h-0A66C2?style=flat-square&logo=clockify&logoColor=white" alt="≤48h" /></td>
+<td style="padding:8px;vertical-align:middle;text-align:right;"><a href="https://www.linkedin.com/in/shahbozms">open →</a></td>
 </tr>
 <tr style="border-bottom:1px solid #eaeef2;">
 <td colspan="6" style="padding:4px 8px 12px 32px;color:#6e7681;font-size:13px;">
-work-facing — roles, collabs, recommendations. Slower here on purpose. <code>/in/shakhbozms</code>
+work-facing — roles, collaborations, recommendations. <code>/in/shahbozms</code>
 </td>
 </tr>
 
