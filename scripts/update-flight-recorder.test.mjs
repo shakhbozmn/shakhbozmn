@@ -28,7 +28,7 @@ const makeRepo = (overrides) => ({
 describe('FEATURED_REPOS', () => {
   it('is a Set with four known repo names', () => {
     assert.ok(FEATURED_REPOS instanceof Set)
-    assert.strictEqual(FEATURED_REPOS.size, 4)
+    assert.strictEqual(FEATURED_REPOS.size, 6)
     assert.ok(FEATURED_REPOS.has('feathers-board'))
     assert.ok(FEATURED_REPOS.has('4work'))
     assert.ok(FEATURED_REPOS.has('scrap-fortress'))
