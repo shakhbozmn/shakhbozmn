@@ -7,6 +7,8 @@ export const FEATURED_REPOS = new Set([
   '4work',
   'scrap-fortress',
   'widly',
+  'gnezdo-public',
+  'flight-delay-prediction',
 ])
 
 export function selectLatestFeaturedRepo(repositories) {
