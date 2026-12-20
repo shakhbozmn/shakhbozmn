@@ -10,7 +10,7 @@ export function renderLivePage() {
 const TIME_ZONE = "Asia/Tashkent";
 const WHOAMI_LINES = [
   "Shahboz Munirov — product-focused software engineer.",
-  "Day job: senior software engineer at EPAM Systems.",
+  "Day job: software engineer at EPAM Systems.",
   "Side build: Gnezdo Travel (real-estate / PMS platform).",
   "Building product and engineering end to end.",
 ];
@@ -181,7 +181,7 @@ const COMMANDS = {
   whoami() {
     return [
       "Shahboz Munirov — product-focused software engineer.",
-      "Day job: senior software engineer at EPAM Systems.",
+      "Day job: software engineer at EPAM Systems.",
       "Side build: Gnezdo Travel (real-estate / PMS platform).",
       "Building product and engineering end to end.",
     ].join("\\n");
@@ -216,22 +216,23 @@ const COMMANDS = {
   about() {
     return [
       "Shahboz — product engineer, Tashkent, UZ.",
-      "Working across product + engineering on <a href=\\"https://github.com/shakhbozmn\\" target=\\"_blank\\">Gnezdo</a>, a real-estate booking / PMS platform.",
+      "Working across product + engineering on <a href=\\"https://github.com/shakhbozmn/gnezdo-public\\" target=\\"_blank\\">Gnezdo</a>, a real-estate booking / PMS platform.",
       "Comfortable owning a feature end to end: spec, build, ship, monitor.",
     ].join("\\n");
   },
   stack() {
     return [
-      "frontend:  React · React Native · Expo · Next.js",
-      "backend:   Node.js · FeathersJS · MongoDB",
-      "infra:     Docker · Traefik · Portainer · Grafana",
+      "frontend:  React · Next.js · TypeScript · React Native · Expo · Tailwind",
+      "backend:   Node.js · FeathersJS · MongoDB · PostgreSQL · Redis",
+      "infra:     Docker · Traefik · Portainer · Grafana · GitHub Actions · Cloudflare Workers",
       "currently learning: Swift, Kotlin (going native)",
     ].join("\\n");
   },
   projects() {
     return [
+      '<a href="https://github.com/shakhbozmn/gnezdo-public" target="_blank">gnezdo-travel</a>           PMS + channel manager (Next.js)',
       '<a href="https://github.com/shakhbozmn/feathers-board" target="_blank">feathers-board</a>          FeathersJS v5 playground',
-      '<a href="https://github.com/shakhbozmn/4work" target="_blank">4work</a>                   two-sided portfolio marketplace (Next.js)',
+      '<a href="https://github.com/shakhbozmn/4work" target="_blank">4work</a>                   two-sided freelance marketplace (Django)',
       '<a href="https://github.com/shakhbozmn/scrap-fortress" target="_blank">scrap-fortress</a>          Unity tower defense',
       '<a href="https://github.com/shakhbozmn/flight-delay-prediction" target="_blank">flight-delay-prediction</a>  US flight-delay risk classifier',
     ].join("\\n");
@@ -239,9 +240,9 @@ const COMMANDS = {
   ls() { return COMMANDS.projects(); },
   contact() {
     return [
-      'telegram  <a href="https://t.me/shakhbozms" target="_blank">t.me/shakhbozms</a>   (fastest, ≤2h)',
+      'telegram  <a href="https://t.me/shahbozms" target="_blank">t.me/shahbozms</a>   (fastest, ≤2h)',
       'email     <a href="mailto:shakhbozmn@gmail.com">shakhbozmn@gmail.com</a>',
-      'linkedin  <a href="https://linkedin.com/in/shakhbozms" target="_blank">/in/shakhbozms</a>   (work stuff)',
+      'linkedin  <a href="https://linkedin.com/in/shahbozms" target="_blank">/in/shahbozms</a>   (work stuff)',
       'website   <a href="https://shahbozms.uz" target="_blank">shahbozms.uz</a>   (long-form writeups)',
     ].join("\\n");
   },
