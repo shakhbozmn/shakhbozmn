@@ -60,7 +60,7 @@
 ## Latest
 
 <!-- FLIGHT_RECORDER:START -->
-**Latest public transmission:** [gnezdo-public](https://github.com/shakhbozmn/gnezdo-public) · TypeScript · updated 2026-08-09
+**Latest public transmission:** [gnezdo-public](https://github.com/shakhbozmn/gnezdo-public) · TypeScript · updated 2026-12-20
 <!-- FLIGHT_RECORDER:END -->
 ## Connections
 
